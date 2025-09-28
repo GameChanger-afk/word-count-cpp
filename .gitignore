@@ -1,0 +1,9 @@
+# Build & binaries
+build/
+*.exe
+word_count
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj*
